@@ -12,3 +12,14 @@ Find the area of the $\triangle PQR$.
 2. 4  
 3. 6  
 4. 5
+
+---
+
+## Solution Outline
+
+### 1. Intercepts of the Parabola
+
+- The **y-intercept** is obtained by setting $x = 0$:
+  $$
+  R = (0, -3)
+  $$
