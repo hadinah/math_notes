@@ -1,6 +1,8 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
+# Reference file: `parabola.md`
+
 def y(x, p):
     return x**2 + p*x - 3
 
